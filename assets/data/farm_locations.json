@@ -1,0 +1,4172 @@
+{
+    "data": {
+        "farm": [
+            {
+                "id": 1966,
+                "name": "Shriram Khanderao Purkar",
+                "tag": "",
+                "farmer": {
+                    "name": "Shriram  Khanderao Purkar",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7917,
+                                "name": "Shriram Khanderao Purkar"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Dhondgavan",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79171167,
+                            19.99711951
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 7800,
+                "name": "ashwini Sahyadri test",
+                "tag": "",
+                "farmer": {
+                    "name": "ashwini sahyadri",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 822,
+                                "name": "Ashwini Sahyadri test"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79059486,
+                            19.99647741
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1713,
+                "name": "Uttam Shivam Demse",
+                "tag": "",
+                "farmer": {
+                    "name": "Shivam Uttam Demse",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7843,
+                                "name": "Shivam Uttam Demse"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78935769,
+                            19.99804421
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 13609,
+                "name": "Sahyadri Farmar Producer Campany Campany",
+                "tag": "FR2",
+                "farmer": {
+                    "name": "Sahyadri Farmar Producer Campany Limited",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 10925,
+                                "name": "Sahyadri Farmer Producer Company"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Niphad",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "181620",
+                    "raw": "Nashik, Maharashtra, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78980229999999,
+                            19.9974533
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 954,
+                "name": "Suprem Fresh Foods",
+                "tag": "",
+                "farmer": {
+                    "name": "Supreme Fresh Foods",
+                    "memberships": []
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422214",
+                    "raw": "Nashik",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78719483,
+                            19.99931831
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 801,
+                "name": "Nanda Export",
+                "tag": "",
+                "farmer": {
+                    "name": "Nanda Export",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 4706,
+                                "name": "Nanda Export"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7915732,
+                            19.99564186
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2072,
+                "name": "Pradip Kumar Dube",
+                "tag": "",
+                "farmer": {
+                    "name": "Default Kisanhub User",
+                    "memberships": []
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78893189,
+                            19.99793741
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5333,
+                "name": "Nashikagricos P. C. LTD",
+                "tag": "",
+                "farmer": {
+                    "name": "Nashikagricos Producer Company LTD",
+                    "memberships": []
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7899176,
+                            19.99627703
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 6349,
+                "name": "Hotchand Jhamandas",
+                "tag": "",
+                "farmer": {
+                    "name": "Default Kisanhub User",
+                    "memberships": []
+                },
+                "verified": false,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78925946,
+                            20.00172786
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 6350,
+                "name": "Hotchand Jhamandas",
+                "tag": "",
+                "farmer": {
+                    "name": "Hotchand Jhamndas",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 3089,
+                                "name": "Hotchand Jhamandaas"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78928225,
+                            20.00173447
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 10335,
+                "name": "Suprem Fresh Foods",
+                "tag": "FR3",
+                "farmer": {
+                    "name": "Supreme Fresh Foods",
+                    "memberships": []
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": "Prosper Park, Shingada Talav, Ganjmal, Nashik, Maharashtra 422001, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78775037825108,
+                            19.993892606429885
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 19086,
+                "name": "Banana Team Test",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Banana Team Test",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 81254,
+                                "name": "Banana team"
+                            }
+                        }
+                    ]
+                },
+                "verified": null,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": "Gotane Wada, Nashik, Nashik, Nashik Division, Maharashtra, India, 422001",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78980229999999,
+                            19.9974533
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 33952,
+                "name": "Harsh Bhai Surejabhai",
+                "tag": "FRM1",
+                "farmer": null,
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": null,
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78867347221374,
+                            19.99834480362353
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 37767,
+                "name": "Gajendra   Kumar",
+                "tag": "FRM1",
+                "farmer": {
+                    "name": "Gajendra   Kumar",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 128757,
+                                "name": "Gajendra  Kumar"
+                            }
+                        }
+                    ]
+                },
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": null,
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79023410379887,
+                            20.000831842155915
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 37899,
+                "name": "Vaibhav Kurkute",
+                "tag": "FRM1",
+                "farmer": {
+                    "name": "Vaibhav Kurkute",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 129297,
+                                "name": "Vaibhav Kurkute"
+                            }
+                        }
+                    ]
+                },
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": null,
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78952164202929,
+                            19.997797204711855
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2543,
+                "name": "Vikram Waman Mhaisdhune",
+                "tag": "",
+                "farmer": {
+                    "name": "Vikram Waman Mhaisdhune",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 9079,
+                                "name": "Vikram Waman Mhaisdhune"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79281208,
+                            20.02896577
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2953,
+                "name": "Suprem Fresh Foods",
+                "tag": "",
+                "farmer": {
+                    "name": "Suprem Fresh Foods Gupta",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 8426,
+                                "name": "Suprem Fresh  Foods"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79274767,
+                            20.0302234
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5084,
+                "name": "P32 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79068394,
+                            20.02967803
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5086,
+                "name": "P34 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79068752,
+                            20.02959407
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 7821,
+                "name": "Ashok Sriram loya",
+                "tag": "",
+                "farmer": {
+                    "name": "Ashok Sriram loya",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 785,
+                                "name": "Ashok sriram loya"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79141126,
+                            20.0283353
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 9616,
+                "name": "Khan Farm",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Mohammad Rafik Khan",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 10863,
+                                "name": "Mohammad Rafik Khan "
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": "VIBGYOR School Rd, Samarth Nagar, Makhmalabad, Nashik, Maharashtra 422004, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7924828007817,
+                            20.0257522814557
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1792,
+                "name": "Shree SaiBaba Fruits",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79063054,
+                            20.02958804
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5080,
+                "name": "P4 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79064813,
+                            20.02960704
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5081,
+                "name": "P5 Shree SaiBaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79070079,
+                            20.0297573
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5082,
+                "name": "P8 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79067116,
+                            20.02963986
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5083,
+                "name": "P7 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79058245,
+                            20.02960658
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5088,
+                "name": "P29 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79067134,
+                            20.02968982
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5089,
+                "name": "P28 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79060891,
+                            20.02968139
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5090,
+                "name": "P30 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79054146,
+                            20.02962637
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5091,
+                "name": "P31 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7906132,
+                            20.02967709
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5092,
+                "name": "P3 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79062519,
+                            20.02959375
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5093,
+                "name": "P24 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79064,
+                            20.0296924
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5094,
+                "name": "P25 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79056961,
+                            20.02969146
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5095,
+                "name": "P26 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79064821,
+                            20.02969482
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5096,
+                "name": "P27 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7906668,
+                            20.02968381
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5097,
+                "name": "P20 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79055068,
+                            20.02970958
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5098,
+                "name": "P21 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79052388,
+                            20.0297409
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5099,
+                "name": "P22 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79057033,
+                            20.0297409
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5100,
+                "name": "P23 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79058998,
+                            20.02972934
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5102,
+                "name": "P2 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7906558,
+                            20.02958972
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5106,
+                "name": "P19 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79055604,
+                            20.02971739
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5107,
+                "name": "P16 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79062035,
+                            20.02977151
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5108,
+                "name": "P18 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79059176,
+                            20.02977823
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5109,
+                "name": "P17 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79058998,
+                            20.02970919
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5110,
+                "name": "P15 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79053281,
+                            20.029773
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5113,
+                "name": "P11 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79065998,
+                            20.02980701
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5114,
+                "name": "P12 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79060093,
+                            20.02972909
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 13562,
+                "name": "Mangal Navanath Bhadange",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Mangal Navanath Bhadange",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 15218,
+                                "name": "Mangal Navanath Bhadange"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": "Samarth Nagar, Panchvati, Nashik, Maharashtra 422004, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7893680855632,
+                            20.0267574589741
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 384,
+                "name": "Siddharth Fruit Suppliers",
+                "tag": "",
+                "farmer": {
+                    "name": "Siddharth Fruit Suppliers",
+                    "memberships": []
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": "Nashik",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78940497,
+                            20.02678203
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5085,
+                "name": "P33 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79065179,
+                            20.02968475
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1842,
+                "name": "Prime Customer Services Private limited",
+                "tag": "",
+                "farmer": {
+                    "name": "Prime Customer Services Privat Limited",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 5666,
+                                "name": "Prime Customer Services Private Limited"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79163897,
+                            20.02873268
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1877,
+                "name": "Krishnakumar Baijnath Agrahari",
+                "tag": "",
+                "farmer": {
+                    "name": "Krishnakumar  Baijnath Agrahari",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 3847,
+                                "name": "Krishnakumar Baijnath Agrahari"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7930736,
+                            20.03014579
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2246,
+                "name": "Masiullah",
+                "tag": "",
+                "farmer": {
+                    "name": "Masiullah Masiullah",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 4438,
+                                "name": "Masiullah"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79083324,
+                            20.02991785
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 4163,
+                "name": "S P FRUIT CO",
+                "tag": "",
+                "farmer": {
+                    "name": "S P FRUIT CO",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 6583,
+                                "name": "S P FRUIT CO"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79043158,
+                            20.0294589
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5111,
+                "name": "P13 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79057995,
+                            20.02975132
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5112,
+                "name": "P14 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79061766,
+                            20.02972228
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5116,
+                "name": "P10 Shree Saibaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79060327,
+                            20.02964322
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5123,
+                "name": "P1 Shree SaiBaba Fruits",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79066401,
+                            20.02958949
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5151,
+                "name": "P",
+                "tag": "",
+                "farmer": {
+                    "name": "Shree Saibaba Fruits",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7890,
+                                "name": "Shree Saibaba Fruits"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": false,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79067831,
+                            20.02975404
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5314,
+                "name": "Navnath Fruit Suppliers",
+                "tag": "",
+                "farmer": {
+                    "name": "Navnath Fruit Suppliers",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 4829,
+                                "name": "Navnath Fruit Suppliers"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78947102,
+                            20.02682424
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5328,
+                "name": "National Fruit Company",
+                "tag": "",
+                "farmer": {
+                    "name": "National Fruit Company",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 4807,
+                                "name": "National Fruit Company"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79163187,
+                            20.02894797
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 7951,
+                "name": "Ansari Juned Hafiz",
+                "tag": "",
+                "farmer": {
+                    "name": "Ansari Juned Hafiz",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 585,
+                                "name": "Ansari Juned Hafiz"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79242949,
+                            20.03025143
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 8437,
+                "name": "Kiran Bhausaheb Akhade",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Kiran Bhausaheb Akhade",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 9712,
+                                "name": "Kiran Bhaisahab Akhade"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422004",
+                    "raw": "VIBGYOR School Rd, Samarth Nagar, Makhmalabad, Nashik, Maharashtra 422004, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78948342055082,
+                            20.02695496567825
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 694,
+                "name": "Santosh Damodar Chaudhari",
+                "tag": "",
+                "farmer": {
+                    "name": "Santosh Damodar Chaudhari",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7252,
+                                "name": "Santosh Damodar Chaudhari"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79045404,
+                            20.01135936
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1771,
+                "name": "Pradeepkumar Rameshchandra Dwivedi",
+                "tag": "",
+                "farmer": {
+                    "name": "Pradeepkumar Rameshchandra Dwivedi",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 5401,
+                                "name": "Pradeepkumar Rameshchandra Dwivedi"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79113331,
+                            20.01023311
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1963,
+                "name": "Harshad Keshavrao Sonawane",
+                "tag": "",
+                "farmer": {
+                    "name": "Harshad Keshavrao Sonawane",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 2998,
+                                "name": "Harshad Keshavrao Sonawane"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79178442,
+                            20.0087893
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2014,
+                "name": "Sharad Kisan Kakad",
+                "tag": "",
+                "farmer": {
+                    "name": "Sharad Kisan Kakad",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7637,
+                                "name": "Sharad Kisan Kakad"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79150547,
+                            20.00930627
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 3636,
+                "name": "Satya Ranjan Paul",
+                "tag": "",
+                "farmer": {
+                    "name": "Satya Ranjan Paul",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7411,
+                                "name": "Satya Ranjan Paul"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79226688,
+                            20.00919601
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 3961,
+                "name": "Sameer Sanjay Rajdev",
+                "tag": "",
+                "farmer": {
+                    "name": "Guru Kripa Fruit Agency",
+                    "memberships": []
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79265983,
+                            20.00933746
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 6255,
+                "name": "Jayant Pandurang Darade",
+                "tag": "",
+                "farmer": {
+                    "name": "Jayant Pandurang Darade",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 3250,
+                                "name": "Jayant Pandurang Darade"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchvati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79283719,
+                            20.00899407
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 6639,
+                "name": "Ganesh Laxaman Banaitdar",
+                "tag": "",
+                "farmer": {
+                    "name": "Ganesh Laxaman Banaitdar",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 2620,
+                                "name": "Ganesh Laxaman Banaitdar"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchvati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79133582,
+                            20.00845724
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 10231,
+                "name": "Supplier ",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Sanket  Balasaheb Murtadak ",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 11578,
+                                "name": "Sanket Balasaheb Murtadak "
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Shop No 1 Fmc Vegitable Market, Malegaon Motor Stand, Panchavati, Nashik, Maharashtra 422003, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7918776273727,
+                            20.009549168087
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 10250,
+                "name": "Supplier ",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Kalpesh  Dipak Murtadak",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 11594,
+                                "name": "Kalpesh Dipak Murtadak "
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Shop No 1 Fmc Vegitable Market, Malegaon Motor Stand, Panchavati, Nashik, Maharashtra 422003, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7918776273727,
+                            20.0095526334982
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 9240,
+                "name": "Manoj Ratan Dhikale ",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Manoj  Ratan Dhikle",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 10419,
+                                "name": "Manoj Ratan Dhikle "
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Unnamed Road, Navnath Nagar, Nashik, Maharashtra 422003, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7929424643517,
+                            20.0183935940779
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1933,
+                "name": "Manoj Ramjit Yadav",
+                "tag": "",
+                "farmer": {
+                    "name": "Manoj Ramjit Yadav",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 4414,
+                                "name": "Manoj Ramjit Yadav"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "India",
+                    "pincode": "422003",
+                    "raw": "422003 ",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79133246839048,
+                            20.009902009564104
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1505,
+                "name": "Gajanan Vijay Ghuge",
+                "tag": "",
+                "farmer": {
+                    "name": "Gajanan Vijay Ghuge",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 2569,
+                                "name": "Gajanan Vijay Ghuge"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79038967,
+                            20.0111108
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1712,
+                "name": "Jahid Son Nafees",
+                "tag": "",
+                "farmer": {
+                    "name": "Jahid Son Nafees",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 3195,
+                                "name": "Jahid Son"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79062135,
+                            20.01051412
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 3338,
+                "name": "Shivansh Trading company,",
+                "tag": "",
+                "farmer": {
+                    "name": "Shivansh Trading company",
+                    "memberships": []
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79170563,
+                            20.01137448
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5973,
+                "name": "Kiran Prabhakar Aaher",
+                "tag": "",
+                "farmer": {
+                    "name": "Kiran Prabhakar Aaher",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 3735,
+                                "name": "Kiran Prabhakar Aaher"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Panchavati",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79083224,
+                            20.00995903
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1886,
+                "name": "Pawan Kumar Solanki",
+                "tag": "",
+                "farmer": {
+                    "name": "Pawan Kumar Solanki",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 5304,
+                                "name": "Pawan Kumar Solanki"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79178509,
+                            20.01051727
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2735,
+                "name": "Umeshchand Trilokinath Agrahari",
+                "tag": "",
+                "farmer": {
+                    "name": "Umeshchand Trilokinath Agrahari",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 8764,
+                                "name": "Umeshchand Trilokinath Agrahari"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79161544,
+                            20.00862012
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 4721,
+                "name": "Pravin Balasaheb Sanap",
+                "tag": "",
+                "farmer": {
+                    "name": "Pravin Balasaheb Sanap",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 5620,
+                                "name": "Pravin Balasaheb Sanap"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79272219,
+                            20.00836557
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 6682,
+                "name": "French beans",
+                "tag": "",
+                "farmer": {
+                    "name": "Default Kisanhub User",
+                    "memberships": []
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Panchavati market",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79232958,
+                            20.00961312
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 9538,
+                "name": "FarmLaxmi Madhukar Kandekar Name ",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Laxmi  Madhukar Kandekar",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 10768,
+                                "name": "Laxmi Madhukar Kandekar "
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Malegaon Rd, Malegaon Stand, Panchavati, Nashik, Maharashtra 422003, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.79197787493467,
+                            20.010898467426927
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 10177,
+                "name": "Supplier ",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Anjana  Pal",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 11509,
+                                "name": "Anjana Pal"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Shop No 1 Fmc Vegitable Market, Malegaon Motor Stand, Panchavati, Nashik, Maharashtra 422003, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7918776273727,
+                            20.009549168087
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1185,
+                "name": "Asha Devendra Pardeshi",
+                "tag": "",
+                "farmer": {
+                    "name": "Asha Devendra Pardeshi",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 684,
+                                "name": "Asha Devendra Pardeshi"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Hatti",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77569117,
+                            20.01215167
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 12565,
+                "name": "Sadashiv Kashmire",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Sadashiv Vitthal Kashmire",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 14108,
+                                "name": "Dattatray Sadashiv Kashmire"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "2QH9+7PH, Chandshi, Nashik, Maharashtra 422003, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77039480954409,
+                            20.028224105708002
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 15121,
+                "name": "Lakshya Jain",
+                "tag": "FRM5",
+                "farmer": null,
+                "verified": false,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "nashik ",
+                    "district": "",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Bhagyodaya colony, Nashik, nashik , Maharashtra, India, 422003",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77590876072645,
+                            20.020513977203883
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 14758,
+                "name": "Supplier",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Pundlik Bhausaheb Jadhav",
+                    "memberships": []
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "India",
+                    "pincode": "422005",
+                    "raw": "2nd Floor Godhagaurav Apartment Shivgiri Colony ",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.75812638551,
+                            20.0085590024661
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 15012,
+                "name": "Lobhi Farm",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Vilas Ravaji Lobhi",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 17357,
+                                "name": "Vilas Ravaji Lobhi"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "",
+                    "state": "India",
+                    "pincode": "422003",
+                    "raw": "Unnamed Road ",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7804138660431,
+                            20.0224793461618
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2928,
+                "name": "Suresh Kashinath Gite",
+                "tag": "",
+                "farmer": {
+                    "name": "Suresh Kashinath Gite",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 8468,
+                                "name": "Suresh Kashinath Gite"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77870563,
+                            20.02857848
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 3278,
+                "name": "Shubham Motiram Malode",
+                "tag": "",
+                "farmer": {
+                    "name": "Shubham Motiram Malode",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 7932,
+                                "name": "Shubham Motiram Malode"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77147742,
+                            20.02615769
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 5955,
+                "name": "Kirti Enterprise",
+                "tag": "",
+                "farmer": {
+                    "name": "Kirti Enterprises",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 3770,
+                                "name": "Kirti Enterprises"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77895709,
+                            20.0245688
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 6919,
+                "name": "Dinesh Sudhakar Raut",
+                "tag": "",
+                "farmer": {
+                    "name": "Dinesh Sudhakar Raut",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 2242,
+                                "name": "Dinesh Sudhakar Raut"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Hirawadi",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78257673,
+                            20.01381251
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 10178,
+                "name": "Supplier ",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Chhanda   Paul",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 11510,
+                                "name": "Chhanda Paul "
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422003",
+                    "raw": "Makhmalabad Rd, Kumavat Nagar, Nashik, Maharashtra 422003, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7814133241773,
+                            20.0259831798999
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 17031,
+                "name": "Sopan Waman Ghode",
+                "tag": "FRM1",
+                "farmer": {
+                    "name": "Sopan Waman Ghode",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 8120,
+                                "name": "Sopan Waman Ghode"
+                            }
+                        }
+                    ]
+                },
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "",
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77910561859608,
+                            20.010483566200275
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 37778,
+                "name": "Haesh Mashi Sharma",
+                "tag": "FRM33",
+                "farmer": null,
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": null,
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77523619681597,
+                            20.01243645923911
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 3241,
+                "name": "Soham farm 001",
+                "tag": "",
+                "farmer": {
+                    "name": "Default Kisanhub User",
+                    "memberships": []
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Pune",
+                    "taluka": "",
+                    "district": "",
+                    "state": "",
+                    "pincode": "",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.7775077,
+                            19.99525167
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 1829,
+                "name": "Moinuddin Kutubuddin  Khan",
+                "tag": "",
+                "farmer": {
+                    "name": "Moinuddin Kutubuddin Khan",
+                    "memberships": []
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Wadala",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422006",
+                    "raw": "Wadala",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78341941,
+                            20.00026885
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 2248,
+                "name": "Nitin Indrabhan Phad",
+                "tag": "",
+                "farmer": {
+                    "name": "Nitin Indrabhan Phad",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 4953,
+                                "name": "Nitin Indrabhan Phad"
+                            }
+                        }
+                    ]
+                },
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422002",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.77784632,
+                            20.001892
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 7990,
+                "name": "Anil Shankar Murtadk",
+                "tag": "",
+                "farmer": {
+                    "name": "Anil Shankar Murtadak",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 529,
+                                "name": "Anil Shankar Murtadak"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78334339,
+                            20.00009834
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 8638,
+                "name": "Rahul Ramdas  Ahire",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Rahul  Ramdas  Ahire",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 9830,
+                                "name": "Rahul Ramdas  Ahire"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422002",
+                    "raw": "Sudha G Ayyer (Dr), Rajhans Shopping Centre, Tilak Wadi, Tilak Wadi, near Old Rto, Tilak Wadi, Jejurkar Wadi, Sharanpur, Nashik, Maharashtra 422002, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.775553368032,
+                            20.0006453295816
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 18999,
+                "name": "Demo Team",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Demo Team",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 76208,
+                                "name": "Demo Team"
+                            }
+                        }
+                    ]
+                },
+                "verified": null,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": "Gotane Wada, Nashik, Nashik, Nashik Division, Maharashtra, India, 422001",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78980229999999,
+                            19.9974533
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 30726,
+                "name": "Subhash Jaywantrao Pawar",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Subhash Jaywantrao Pawar",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 103764,
+                                "name": "Subhash Jaywantrao Pawar"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": "XQWQ+XWM, Lokhand Bazar, Koknipura, Nashik, Maharashtra 422001, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78980229999999,
+                            19.9974533
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 32750,
+                "name": "punam  kalu  Bendkoli ",
+                "tag": "FR2",
+                "farmer": {
+                    "name": "punam  kalu  Bendkoli ",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 87323,
+                                "name": "Punam Kalu Bendkoli "
+                            }
+                        }
+                    ]
+                },
+                "verified": null,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Shalimar",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": "A221, Lane, CBS, Shalimar, Nashik, Maharashtra 422001, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78320872783661,
+                            20.0014799086225
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 34577,
+                "name": "Faisal Mainuddin Bagwan",
+                "tag": "FR1",
+                "farmer": {
+                    "name": "Faisal Mainuddin Bagwan",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 116487,
+                                "name": "Faisal Mainuddin Bagwan"
+                            }
+                        }
+                    ]
+                },
+                "verified": true,
+                "active": true,
+                "farmSetuQC": null,
+                "address": {
+                    "village": "Ganjmal",
+                    "taluka": "Nashik",
+                    "district": "Nashik",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": "11, sarvoday nagar, Ganjmal, Nashik, Maharashtra 422001, India",
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78655880689621,
+                            19.99596921069571
+                        ]
+                    }
+                }
+            },
+            {
+                "id": 35397,
+                "name": "Tanuja Sahane",
+                "tag": "FRM1",
+                "farmer": {
+                    "name": "Tanuja Sahane",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 99517,
+                                "name": "Tanuja  sahane"
+                            }
+                        }
+                    ]
+                },
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "address": {
+                    "village": "Nashik",
+                    "taluka": null,
+                    "district": "Nashik Division",
+                    "state": "Maharashtra",
+                    "pincode": "422001",
+                    "raw": null,
+                    "location": {
+                        "type": "Point",
+                        "crs": {
+                            "type": "name",
+                            "properties": {
+                                "name": "urn:ogc:def:crs:EPSG::4326"
+                            }
+                        },
+                        "coordinates": [
+                            73.78901772201061,
+                            19.998457255936266
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+}

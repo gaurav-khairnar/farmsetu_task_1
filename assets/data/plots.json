@@ -1,0 +1,778 @@
+{
+    "data": {
+        "plot": [
+            {
+                "id": 23846,
+                "name": "Shivaji Trambak Gangurde",
+                "tag": "P1",
+                "verified": null,
+                "active": true,
+                "farmSetuQC": null,
+                "field": {
+                    "id": 26077,
+                    "name": "Shivaji Trambak Gangurde",
+                    "tag": "F1",
+                    "farm": {
+                        "id": 15996,
+                        "name": "Shivaji Trambak Gangurde",
+                        "tag": "FR1"
+                    }
+                },
+                "farmer": {
+                    "name": "Shivaji Trambak Gangurde",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 21691,
+                                "name": "Shivaji Trambak Gangurde"
+                            }
+                        }
+                    ]
+                },
+                "area": 0.64585,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.77871569246055,
+                                20.009913350884165
+                            ],
+                            [
+                                73.77835426479578,
+                                20.009936348558455
+                            ],
+                            [
+                                73.77842769026756,
+                                20.010509084074954
+                            ],
+                            [
+                                73.77883370965719,
+                                20.01051475471321
+                            ],
+                            [
+                                73.77871569246055,
+                                20.009913350884165
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Maize",
+                            "color": "#d8c451"
+                        },
+                        "variety": {
+                            "name": "SUGAR 75"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 25377,
+                "name": "Sopan Waman Ghode",
+                "tag": "PLT1",
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 27547,
+                    "name": "Sopan Waman Ghode",
+                    "tag": "FLD1",
+                    "farm": {
+                        "id": 17031,
+                        "name": "Sopan Waman Ghode",
+                        "tag": "FRM1"
+                    }
+                },
+                "farmer": {
+                    "name": "Sopan Waman Ghode",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 8120,
+                                "name": "Sopan Waman Ghode"
+                            }
+                        }
+                    ]
+                },
+                "area": 1.6904,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.77910561859608,
+                                20.010483566200275
+                            ],
+                            [
+                                73.77907913178205,
+                                20.009879011884784
+                            ],
+                            [
+                                73.77804715186357,
+                                20.009970687545312
+                            ],
+                            [
+                                73.77809174358845,
+                                20.010513179535934
+                            ],
+                            [
+                                73.77910561859608,
+                                20.010483566200275
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Tomato",
+                            "color": "#e64524"
+                        },
+                        "variety": {
+                            "name": "Aryaman"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 47561,
+                "name": "Harshal Mahadevrao Galgale",
+                "tag": "PLT4",
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 48862,
+                    "name": "Harshal Mahadevrao Galgale",
+                    "tag": "FLD4",
+                    "farm": {
+                        "id": 24421,
+                        "name": "Sakshi sunil  shelke",
+                        "tag": "FRM1"
+                    }
+                },
+                "farmer": {
+                    "name": "Harshal Mahadevrao Galgale",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 15085,
+                                "name": "FarmSetu Team"
+                            }
+                        },
+                        {
+                            "group": {
+                                "id": 15085,
+                                "name": "FarmSetu Team"
+                            }
+                        }
+                    ]
+                },
+                "area": 2.1221,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.7772310897708,
+                                20.01127776872989
+                            ],
+                            [
+                                73.77710368484259,
+                                20.010711336713012
+                            ],
+                            [
+                                73.7782684341073,
+                                20.010646439477416
+                            ],
+                            [
+                                73.77836465835571,
+                                20.01112088175701
+                            ],
+                            [
+                                73.7780686095357,
+                                20.011388975666122
+                            ],
+                            [
+                                73.7772310897708,
+                                20.01127776872989
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Table Grape",
+                            "color": "#0cf23e"
+                        },
+                        "variety": {
+                            "name": "Tas a Ganesh Seedless"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 47822,
+                "name": "Akshay Dixit",
+                "tag": "PLT1",
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 49125,
+                    "name": "Akshay Dixit",
+                    "tag": "FLD1",
+                    "farm": {
+                        "id": 19002,
+                        "name": "Ashutosh Pangavhane",
+                        "tag": "FR1"
+                    }
+                },
+                "farmer": {
+                    "name": "Akshay Dixit",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 6820,
+                                "name": "Sahyadri SFPCL 2023"
+                            }
+                        }
+                    ]
+                },
+                "area": 3.8363,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.7784706056118,
+                                20.011409767889102
+                            ],
+                            [
+                                73.7791096419096,
+                                20.010575241508537
+                            ],
+                            [
+                                73.78027707338333,
+                                20.010518850174037
+                            ],
+                            [
+                                73.7803253531456,
+                                20.011455132729704
+                            ],
+                            [
+                                73.7784706056118,
+                                20.011409767889102
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Table Grape",
+                            "color": "#0cf23e"
+                        },
+                        "variety": {
+                            "name": "ARDTHIRTYFIVE - ARRA Fire Crunch™"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 1235,
+                "name": "Asha Devendra Pardeshi",
+                "tag": "P1",
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 396,
+                    "name": "Asha Devendra Pardeshi",
+                    "tag": "F1",
+                    "farm": {
+                        "id": 1185,
+                        "name": "Asha Devendra Pardeshi",
+                        "tag": ""
+                    }
+                },
+                "farmer": {
+                    "name": "Asha Devendra Pardeshi",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 684,
+                                "name": "Asha Devendra Pardeshi"
+                            }
+                        }
+                    ]
+                },
+                "area": 1.95592,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.77478525,
+                                20.01501182
+                            ],
+                            [
+                                73.77580516,
+                                20.01498473
+                            ],
+                            [
+                                73.77571329,
+                                20.01425229
+                            ],
+                            [
+                                73.77483118,
+                                20.01430616
+                            ],
+                            [
+                                73.77478525,
+                                20.01501182
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Tomato",
+                            "color": "#e64524"
+                        },
+                        "variety": {
+                            "name": "KESHAR"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 5643,
+                "name": "Dinesh Sudhakar Raut",
+                "tag": "P1",
+                "verified": false,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 3906,
+                    "name": "Dinesh Sudhakar Raut",
+                    "tag": "P1",
+                    "farm": {
+                        "id": 6919,
+                        "name": "Dinesh Sudhakar Raut",
+                        "tag": ""
+                    }
+                },
+                "farmer": {
+                    "name": "Dinesh Sudhakar Raut",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 2242,
+                                "name": "Dinesh Sudhakar Raut"
+                            }
+                        }
+                    ]
+                },
+                "area": 1.2384,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.78206845,
+                                20.01425229
+                            ],
+                            [
+                                73.78260858,
+                                20.01429104
+                            ],
+                            [
+                                73.78244866,
+                                20.01338722
+                            ],
+                            [
+                                73.78192496,
+                                20.01356584
+                            ],
+                            [
+                                73.78206845,
+                                20.01425229
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Tomato",
+                            "color": "#e64524"
+                        },
+                        "variety": {
+                            "name": "KESHAR"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 40880,
+                "name": "Pundalik  Nana  Bendkoli ",
+                "tag": "PLT1",
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 42404,
+                    "name": "Pundalik  Nana  Bendkoli ",
+                    "tag": "FLD1",
+                    "farm": {
+                        "id": 22449,
+                        "name": "Pundalik  Nana  Bendkoli ",
+                        "tag": "FRM1"
+                    }
+                },
+                "farmer": {
+                    "name": "Pundalik  Nana  Bendkoli ",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 87276,
+                                "name": "Pundalik  Nana  Bendkoli "
+                            }
+                        }
+                    ]
+                },
+                "area": 2.6673,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.77853464335203,
+                                20.0167202006702
+                            ],
+                            [
+                                73.77849474549294,
+                                20.01604825512188
+                            ],
+                            [
+                                73.77986367791891,
+                                20.015940831774618
+                            ],
+                            [
+                                73.77993576228619,
+                                20.016601436944814
+                            ],
+                            [
+                                73.77853464335203,
+                                20.0167202006702
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Table Grape",
+                            "color": "#0cf23e"
+                        },
+                        "variety": {
+                            "name": "2A Clone Seedless"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 42916,
+                "name": "Mahesh Dashrath Somwanshi",
+                "tag": "P1",
+                "verified": true,
+                "active": true,
+                "farmSetuQC": null,
+                "field": {
+                    "id": 44431,
+                    "name": "Mahesh Dashrath Somwanshi",
+                    "tag": "F1",
+                    "farm": {
+                        "id": 30932,
+                        "name": "Mahesh Dashrath Somwanshi",
+                        "tag": "FR1"
+                    }
+                },
+                "farmer": {
+                    "name": "Mahesh Dashrath Somwanshi",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 104065,
+                                "name": "Mahesh Dashrath Somwanshi"
+                            }
+                        }
+                    ]
+                },
+                "area": 1.2526,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.77756770700216,
+                                20.01564691356095
+                            ],
+                            [
+                                73.77751775085926,
+                                20.015051199826885
+                            ],
+                            [
+                                73.778259716928,
+                                20.014949446277065
+                            ],
+                            [
+                                73.7783120200038,
+                                20.015518068211602
+                            ],
+                            [
+                                73.77756770700216,
+                                20.01564691356095
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Maize",
+                            "color": "#d8c451"
+                        },
+                        "variety": {
+                            "name": "Golden Honey"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 47657,
+                "name": "Harshal Mahadevrao Galgale",
+                "tag": "PLT71",
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 48958,
+                    "name": "Harshal Mahadevrao Galgale",
+                    "tag": "FLD71",
+                    "farm": {
+                        "id": 13600,
+                        "name": "Farm 1",
+                        "tag": "FRM039"
+                    }
+                },
+                "farmer": {
+                    "name": "Harshal Mahadevrao Galgale",
+                    "memberships": [
+                        {
+                            "group": {
+                                "id": 15085,
+                                "name": "FarmSetu Team"
+                            }
+                        },
+                        {
+                            "group": {
+                                "id": 15085,
+                                "name": "FarmSetu Team"
+                            }
+                        }
+                    ]
+                },
+                "area": 1.188,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.77905633300543,
+                                20.01492361409604
+                            ],
+                            [
+                                73.77895139157772,
+                                20.014370741399834
+                            ],
+                            [
+                                73.7797413021326,
+                                20.014245990368895
+                            ],
+                            [
+                                73.77971649169922,
+                                20.01482217549051
+                            ],
+                            [
+                                73.77905633300543,
+                                20.01492361409604
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Table Grape",
+                            "color": "#0cf23e"
+                        },
+                        "variety": {
+                            "name": "Crimson Seedless"
+                        }
+                    }
+                ]
+            },
+            {
+                "id": 52090,
+                "name": "Haesh Mashi Sharma",
+                "tag": "PLT33",
+                "verified": null,
+                "active": true,
+                "farmSetuQC": false,
+                "field": {
+                    "id": 53263,
+                    "name": "Haesh Mashi Sharma",
+                    "tag": "FLD33",
+                    "farm": {
+                        "id": 37778,
+                        "name": "Haesh Mashi Sharma",
+                        "tag": "FRM33"
+                    }
+                },
+                "farmer": null,
+                "area": 0.3945,
+                "areaUnit": {
+                    "name": "Acre"
+                },
+                "area_catered": {
+                    "type": "Polygon",
+                    "crs": {
+                        "type": "name",
+                        "properties": {
+                            "name": "urn:ogc:def:crs:EPSG::4326"
+                        }
+                    },
+                    "coordinates": [
+                        [
+                            [
+                                73.77523619681597,
+                                20.01243645923911
+                            ],
+                            [
+                                73.77617966383696,
+                                20.01224428984286
+                            ],
+                            [
+                                73.77575486898422,
+                                20.01203951891639
+                            ],
+                            [
+                                73.77523619681597,
+                                20.01243645923911
+                            ]
+                        ]
+                    ]
+                },
+                "crops": [
+                    {
+                        "crop": {
+                            "name": "Table Grape",
+                            "color": "#0cf23e"
+                        },
+                        "variety": {
+                            "name": "Black Beauty Seedless"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
