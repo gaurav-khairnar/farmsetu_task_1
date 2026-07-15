@@ -21,10 +21,6 @@ per-item weather lookups via OpenWeatherMap.
    flutter run -d chrome # web
    ```
 
-**Never commit `.env`** — it's already in `.gitignore`. The app fails
-gracefully with an "Invalid API key" message if it's missing/wrong
-rather than crashing.
-
 ## Architecture
 
 **State management: Cubit (flutter_bloc)**
